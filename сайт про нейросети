@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нейросети в обществе</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .section p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .fact-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .fact-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .fact-card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .fact-card p {
+            color: #555;
+            margin: 0;
+        }
+        
+        .stats-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 1.1em;
+        }
+        
+        .faq-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .faq-question {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .faq-answer {
+            color: #666;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        
+        footer p {
+            margin: 5px 0;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Мир нейросетей</h1>
+            <p>Как искусственный интеллект меняет нашу жизнь</p>
+        </header>
+        
+        <div class="content">
+            <div class="section">
+                <h2>Что такое нейросети?</h2>
+                <p>Нейросети — это математические модели, созданные по подобию работы человеческого мозга. Они состоят из множества связанных между собой искусственных «нейронов», которые объединены в слои. Благодаря сложной системе связей нейросеть способна обучаться решать различные задачи без прямого программирования.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Интересные факты о нейросетях</h2>
+                <div class="facts-grid">
+                    <div class="fact-card">
+                        <h3>Факт 1</h3>
+                        <p>Первая нейросеть была создана в 1958 году психологом Фрэнком Розенблаттом и называлась "Марк-1" или "Персептрон".</p>
+                    </div>
+                    <div class="fact-card">
+                        <h3>Факт 2</h3>
+                        <p>Современные нейросети могут создавать картины, музыку и даже писать стихи, которые сложно отличить от человеческих.</p>
+                    </div>
+                    <div class="fact-card">
+                        <h3>Факт 3</h3>
+                        <p>Нейросети уже сейчас ставят медицинские диагнозы точнее некоторых врачей, особенно в анализе рентгеновских снимков.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number" id="stat1">85%</div>
+                    <div class="stat-label">компаний используют ИИ</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="stat2">200+</div>
+                    <div class="stat-label">миллиардов долларов рынок ИИ</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="stat3">70%</div>
+                    <div class="stat-label">задач автоматизировано</div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Часто задаваемые вопросы</h2>
+                <div class="faq-item">
+                    <div class="faq-question">Опасно ли развитие нейросетей?</div>
+                    <div class="faq-answer">Как и любая технология, нейросети несут как риски, так и возможности. Важно разрабатывать этичные правила использования и не забывать критически оценивать результаты их работы.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Какую нейросеть выбрать новичку?</div>
+                    <div class="faq-answer">Для русскоязычных – DeepSeek или GigaChat. Они бесплатные, понимают контекст и не требуют дополнительных настроек.</div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2026 Проект «Нейросети в обществе»</p>
+            <p>Выполнил: Клюев Антон, ученик 9-6 класса</p>
+            <p>Создано с помощью нейросети DeepSeek</p>
+        </footer>
+    </div>
+    
+    <script>
+        function animateCounter(id, target) {
+            let el = document.getElementById(id);
+            if (!el) return;
+            
+            let current = 0;
+            let step = target / 50;
+            let timer = setInterval(function() {
+                current += step;
+                if (current >= target) {
+                    if (id === 'stat1' || id === 'stat3') {
+                        el.textContent = Math.round(current) + '%';
+                    } else {
+                        el.textContent = Math.round(current) + '+';
+                    }
+                    clearInterval(timer);
+                } else {
+                    if (id === 'stat1' || id === 'stat3') {
+                        el.textContent = Math.round(current) + '%';
+                    } else {
+                        el.textContent = Math.round(current) + '+';
+                    }
+                }
+            }, 30);
+        }
+        
+        window.onload = function() {
+            animateCounter('stat1', 85);
+            animateCounter('stat2', 200);
+            animateCounter('stat3', 70);
+        };
+    </script>
+</body>
+</html>
